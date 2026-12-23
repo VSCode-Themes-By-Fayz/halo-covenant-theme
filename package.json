@@ -1,0 +1,27 @@
+{
+	"name": "covenant-theme",
+	"displayName": "Covenant Theme",
+	"description": "Covenant color theme for Visual Studio Code.",
+	"version": "0.0.1",
+	"publisher": "fayzs",
+	"engines": {
+		"vscode": "^1.60.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Covenant",
+				"uiTheme": "vs-dark",
+				"path": "./themes/fayz-covernant-mode-v2-color-theme.json"
+			}
+		]
+	},
+	"__metadata": {
+		"installedTimestamp": 1778167730486,
+		"targetPlatform": "undefined",
+		"size": 84153
+	}
+}
